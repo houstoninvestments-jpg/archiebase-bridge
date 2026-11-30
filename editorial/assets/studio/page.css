@@ -398,3 +398,14 @@ body{font-weight:400}
 .next-steps li::before{content:counter(step);display:block;font-weight:800;color:var(--brick-ink);margin-bottom:.2rem}
 .next-steps strong{display:block;font-weight:800}
 @media(max-width:680px){.next-steps ol{grid-template-columns:1fr;gap:.9rem}}
+
+
+.work-lead{max-width:54ch;margin:.85rem 0 0;font-size:clamp(1.02rem,1.25vw,1.2rem);line-height:1.45}
+.project-grid.featured{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:0}
+.project-grid.featured h4{font-size:clamp(1.15rem,1.5vw,1.55rem)}
+.project-grid.featured p{max-width:46ch;font-size:clamp(.9rem,1.05vw,1.08rem)}
+.project-grid p{overflow-wrap:break-word}
+html{overflow-x:clip}
+@media(max-width:640px){
+  .project-grid.featured{grid-template-columns:1fr}
+}
