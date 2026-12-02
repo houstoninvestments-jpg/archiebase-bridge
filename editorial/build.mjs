@@ -17,6 +17,7 @@ const skip = new Set([
 
 const publicPages = [
   { loc: '/', file: 'index.html' },
+  { loc: '/projects/', file: 'projects/index.html' },
   { loc: '/about.html', file: 'about.html' },
   { loc: '/tools.html', file: 'tools.html' },
   { loc: '/privacy.html', file: 'privacy.html' }

@@ -409,3 +409,27 @@ html{overflow-x:clip}
 @media(max-width:640px){
   .project-grid.featured{grid-template-columns:1fr}
 }
+
+
+/* Studio project directory and footer wrap (no horizontal scroll) */
+footer{flex-wrap:wrap;gap:.65rem 1.25rem}
+.directory{margin:0 var(--gutter);padding:clamp(2.4rem,5.5vw,6.5rem) 0 clamp(3.25rem,6.5vw,8rem)}
+.directory .work-head{margin-bottom:clamp(1.8rem,3.5vw,3rem)}
+.directory h1{font:800 clamp(3.2rem,6.4vw,6.4rem)/.9 Block,Impact,sans-serif;letter-spacing:-.048em;margin:0}
+.directory h1 em{font:italic normal .9em/.94 Georgia,serif;letter-spacing:-.074em;color:var(--brick)}
+.directory-index{display:flex;flex-direction:column;gap:clamp(1.8rem,3.4vw,2.8rem)}
+.directory-group h2{font:800 clamp(1.15rem,1.65vw,1.65rem)/1.22 Manrope,Arial,sans-serif;letter-spacing:-.035em;border-top:1px solid var(--rule);padding-top:.85rem;margin:0 0 .35rem}
+.directory-list{list-style:none;margin:0;padding:0}
+.directory-list a{display:grid;grid-template-columns:minmax(8.5rem,16rem) minmax(0,1fr);gap:.2rem 1.2rem;align-items:baseline;padding:.8rem 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink);min-width:0}
+.directory-list li:first-child a{border-top:1px solid var(--rule)}
+.directory-list strong{font-weight:800;font-size:clamp(1rem,1.2vw,1.2rem);letter-spacing:-.03em;overflow-wrap:anywhere}
+.directory-list span{font-size:clamp(.9rem,1.05vw,1.02rem);line-height:1.45;overflow-wrap:break-word}
+.directory-list a:hover strong,.directory-list a:focus-visible strong{color:var(--brick-ink);text-decoration:underline;text-underline-offset:.18em}
+.directory-list a:focus-visible{outline:2px solid var(--brick);outline-offset:4px}
+@media(max-width:640px){
+  .directory-list a{grid-template-columns:1fr;gap:.2rem;padding:.75rem 0}
+}
+
+@media(max-width:640px){
+  footer{justify-content:flex-start;column-gap:1.15rem;row-gap:.45rem}
+}
