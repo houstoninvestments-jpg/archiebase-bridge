@@ -218,6 +218,7 @@ body{font-weight:400}
   gap:clamp(1.3rem,2.2vw,2.15rem) clamp(.85rem,1.6vw,1.6rem);
 }
 .project-entry{display:flex;flex-direction:column;height:100%;min-width:0;color:var(--ink);text-decoration:none}
+.project-entry picture{display:block;width:100%;}
 .project-entry img{
   display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;object-position:top;
   border-radius:3px;box-shadow:0 0 0 1px #66554024;
